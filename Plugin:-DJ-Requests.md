@@ -1,4 +1,4 @@
-# ZNC Plugin: DJ Requests Console
+# AdiIRC Plugin: DJ Requests Console
 This plugin is designed for DJs to accept song requests in public channels and privmsg. 
 
 ### Usage
