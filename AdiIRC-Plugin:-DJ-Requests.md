@@ -1,5 +1,4 @@
-# AdiIRC Plugin: DJ Requests Console
-This plugin is designed for DJs to accept song requests in public channels and privmsg. 
+**About this plugin:** This plugin is designed for DJs to accept song requests in public channels and privmsg. 
 
 ### Usage
 * Install and Load the DLL into AdiIRC.
