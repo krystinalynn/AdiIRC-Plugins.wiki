@@ -5,11 +5,11 @@ Remember, due to the way Windows handles security with regards to executable cod
 
 Available Pages:
 
-1. [DJ-Requests](https://github.com/krystinalynn/AdiIRC-Plugins/wiki/Plugin:-DJ-Requests)
+1. [DJ-Requests](https://github.com/krystinalynn/AdiIRC-Plugins/wiki/AdiIRC-Plugin:-DJ-Requests)
    * This plugin requires a third party to issue commands to function.
    * This plugin employs use of a GUI.
 
-2. [OperTools](https://github.com/krystinalynn/AdiIRC-Plugins/wiki/Plugin:-OperTools)
+2. [OperTools](https://github.com/krystinalynn/AdiIRC-Plugins/wiki/AdiIRC-Plugin:-OperTools)
    * This plugin is still in development. Not all features have been implemented.
    * This plugin is for use by IRC Operators only. It will not function for regular users.
    * This plugin won't work on all ircd servers, due to the differences between servers.
