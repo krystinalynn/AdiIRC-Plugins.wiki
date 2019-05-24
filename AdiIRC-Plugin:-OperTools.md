@@ -1,5 +1,4 @@
-# AdiIRC Plugin: OperTools
-This plugin contains tools for IRC Operators. 
+**About this plugin:** This plugin contains tools for IRC Operators. 
 
 ### Special Notes
 * This plugin won't work if you aren't an IRC Operator.
