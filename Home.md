@@ -9,3 +9,8 @@ Available Pages:
    * This plugin requires a third party to issue commands to function.
    * This plugin employs use of a GUI.
 
+2. [OperTools](https://github.com/krystinalynn/AdiIRC-Plugins/wiki/Plugin:-OperTools)
+   * This plugin is still in development. Not all features have been implemented.
+   * This plugin is for use by IRC Operators only. It will not function for regular users.
+   * This plugin won't work on all ircd servers, due to the differences between servers.
+   * This plugin does not have a GUI.
